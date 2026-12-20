@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A live, installable class timetable that shows what's on right now and what's next.">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Live Timetable">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<title>Live Timetable</title>
+</head>
+<body>
+<div class="w" id="app">
+  <div class="brand" id="brand"></div>
+  <div class="top">
+    <div><div class="clock" id="clk"></div><div class="date" id="dt"></div></div>
+  </div>
+  <div class="bt" id="bt"></div>
+  <div class="now" id="now"></div>
+  <div class="nx" id="nx"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="list"></div>
+  <div class="ft" id="ft"></div>
+  <noscript><p class="sub">This app needs JavaScript enabled.</p></noscript>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });</script>
+</body>
+</html>
