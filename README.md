@@ -182,6 +182,9 @@ Live-Timetable/
 
 **Times look wrong.** Use 24-hour format in `config.js`: `13:30`, not `1:30 PM`.
 
+**This is my first repo.**
+**Thank you for at least reading it.**
+
 ---
 
 ## License
